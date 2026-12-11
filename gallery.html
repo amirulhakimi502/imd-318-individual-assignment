@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="author" content="Amirul Hakimi">
+  <title>Gallery | Amirul Hakimi</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation and search -->
+  <header>
+    <nav aria-label="Main">
+      <ul class="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="biodata.html">Biodata</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="family.html">Family</a></li>
+        <li><a href="gallery.html" aria-current="page">Gallery</a></li>
+        <li><a href="reflection.html">Reflection</a></li>
+      </ul>
+    </nav>
+    <div class="tools">
+      <input id="search" type="search" list="pages" placeholder="Search pages" aria-label="Search pages">
+      <datalist id="pages">
+        <option value="Home">
+        <option value="Biodata">
+        <option value="Experience">
+        <option value="Education">
+        <option value="Family">
+        <option value="Gallery">
+        <option value="Reflection">
+      </datalist>
+      <span id="clock"></span>
+    </div>
+  </header>
+
+  <!-- Page content -->
+  <main>
+    <h1>Gallery</h1>
+    <p>My Past Collection of Memory.</p>
+
+    <section>
+      <div class="grid">
+        <figure><img src="images/1.jpeg" alt="Artwork 1"></figure>
+        <figure><img src="images/2.jpeg" alt="Artwork 2"></figure>
+        <figure><img src="images/3.jpeg" alt="Artwork 3"></figure>
+        <figure><img src="images/4.jpeg" alt="Artwork 4"></figure>
+        <figure><img src="images/5.jpeg" alt="Artwork 5"></figure>
+        <figure><img src="images/6.jpeg" alt="Artwork 6"></figure>
+        <figure><img src="images/7.jpeg" alt="Artwork 7"></figure>
+        <figure><img src="images/8.jpeg" alt="Artwork 8"></figure>
+        <figure><img src="images/9.jpeg" alt="Artwork 9"></figure>
+        <figure><img src="images/10.jpeg" alt="Artwork 10"></figure>
+        <figure><img src="images/11.jpeg" alt="Artwork 11"></figure>
+        <figure><img src="images/12.jpeg" alt="Artwork 12"></figure>
+        <figure><img src="images/13.jpeg" alt="Artwork 13"></figure>
+        <figure><img src="images/14.jpeg" alt="Artwork 14"></figure>
+      </div>
+    </section>
+
+    <section>
+      <h2>Video</h2>
+      <div class="grid">
+        <video controls src="media/golf.mp4">Your browser cannot play this video.</video>
+        <video controls src="media/cart.mp4">Your browser cannot play this video.</video>
+        <video controls src="media/water.mp4">Your browser cannot play this video.</video>
+      </div>
+    </section>
+  </main>
+
+  <!-- Ownership and dates -->
+  <footer>
+    <p>&copy; 2026 Amirul Hakimi, UiTM 2024411012. This site is owned and maintained by me.</p>
+    <p>Created 10 November 2026. Last updated 11 December 2026. Information collected November 2026.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
